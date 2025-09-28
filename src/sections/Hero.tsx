@@ -6,7 +6,7 @@ const Hero = () => {
             <div className="relative z-20 flex flex-col lg:flex-row h-full max-w-screen-xl mx-auto px-6">
                 <div className="flex-1 flex flex-col pt-8 justify-center text-center items-center lg:justify-center lg:items-start lg:text-left lg:pt-0">
                     <span className="uppercase text-white text-sm font-bold mb-2 block">
-                        Portrait:
+                        Portrait by A:
                     </span>
                     <h1 className="text-white font-extrabold text-4xl sm:text-5xl mb-6">
                         Pixel
@@ -14,9 +14,8 @@ const Hero = () => {
                             Artist
                         </span>
                     </h1>
-                    <p className="text-stone-100 text-base md:text-2xl max-w-md">
-                        I create digital experiences that are both visually stunning and functionally elegant. 
-                        Every project is a careful balance of form and function, designed to leave a lasting impression.
+                    <p className="text-stone-100 text-base font-sans md:text-2xl max-w-md">
+                        Recreating what captivates us reveals hidden beauty. Each piece opens a window, inviting viewers to explore fragments and keep returning.
                     </p>
                     <button className="mt-8 flex text-white uppercase py-4 text-base font-light px-10 border border-white rounded-md hover:bg-white/20 hover:cursor-pointer">
                         <svg
@@ -44,7 +43,9 @@ const Hero = () => {
                         alt=""
                         aria-hidden="true"
                         src="src/assets/img/church.webp"
-                        className="max-h-full max-w-full object-contain mt-auto"
+                        className="max-h-full max-w-full object-contain mt-auto pointer-events-none"
+                        draggable="false"
+                        onDragStart={() => false}
                     />
                 </div>
             </div>

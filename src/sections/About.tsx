@@ -10,9 +10,8 @@ const About = () => {
                 </h2>
                 <HeadingUnderline />
                 <p className="text-lg text-gray-100 leading-relaxed mb-8 font-poppins">
-                    I am a digital artist and developer who finds inspiration at the intersection
-                    of technology and creative expression. My work explores how algorithms can
-                    generate beauty, and how code can become a brush for the modern soul.
+                    I am a digital artist and developer who finds inspiration at the intersection of technology and creative expression. 
+                    By combining creativity with technology, I create deeper, more intricate experiences that neither could achieve alone — using code as a brush for the modern soul.
                 </p>
                 <div className="flex flex-wrap gap-3 justify-center sm:justify-start">
                     {["Pixel Art", "Web Development", "Digital Design", "UI/UX"].map((tag, i) => (
@@ -28,7 +27,9 @@ const About = () => {
             <img
                 alt=""
                 aria-hidden="true"
-                className="absolute w-full max-w-md bottom-0 opacity-30 lg:opacity-100"
+                className="absolute w-full max-w-md bottom-0 opacity-30 lg:opacity-100 pointer-events-none"
+                draggable="false"
+                onDragStart={() => false}
                 loading="lazy"
                 src="src/assets/img/flowers.webp"
             />

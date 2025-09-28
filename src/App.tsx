@@ -7,7 +7,7 @@ import Navbar from "./components/Navbar"
 function App() {
 
   return (
-    <>
+    <div onContextMenu={(e)=> e.preventDefault()}>
       <Navbar/>
       <main className="bg-neutral-cream">
         <Hero/>
@@ -15,7 +15,7 @@ function App() {
         <About/>
         <Contact/>
       </main>
-    </>
+    </div>
   )
 }
 

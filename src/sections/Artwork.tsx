@@ -32,8 +32,8 @@ const Artwork = () => {
                     <div className="text-center mb-16">
                         <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-6">Digital Collection</h2>
                         <HeadingUnderline/>
-                        <p className="text-lg text-gray-600 max-w-2xl fonts-popins mx-auto leading-relaxed">
-                            Each piece embodies a unique dialogue between technology and emotion, capturing moments of inspiration through contemporary visual forms.
+                        <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                            Each piece reflects a dialogue between technology and emotion, capturing fleeting moments of inspiration through contemporary digital forms.
                         </p>
                     </div>
                 </div>
@@ -44,7 +44,9 @@ const Artwork = () => {
                             <CardBody className="overflow-visible p-0">
                                 <Image 
                                     alt={artwork.title}
-                                    className="w-full object-cover object-center h-[160px]"
+                                    className="w-full object-cover object-center h-[160px] pointer-events-none"
+                                    draggable="false"
+                                    onDragStart={() => false}
                                     style={{
                                         backgroundColor: artwork.primaryColor
                                     }}

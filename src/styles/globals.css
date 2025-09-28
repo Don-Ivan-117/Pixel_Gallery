@@ -15,3 +15,17 @@
   /* Neutro / crema para secciones */
   --color-neutral-cream: #f8f0e3;
 }
+
+/* Added custom styles for poetic typography */
+.poetic-quote {
+  font-family: "Georgia", "Times New Roman", serif;
+  line-height: 1.5;
+  letter-spacing: 0.02rem;
+}
+
+.quote-marks {
+  font-size: 1.5em;
+  line-height: 0;
+  vertical-align: -0.1em;
+  opacity: 0.7;
+}

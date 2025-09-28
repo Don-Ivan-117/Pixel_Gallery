@@ -45,12 +45,13 @@ const initialForm: contactFormType = {
             setSubmitStatus("success");
             setContactForm(initialForm);
 
-            // Reinicia submitStatus después de 3s
             setTimeout(() => setSubmitStatus("idle"), 3000);
 
         } catch (error) {
             console.error("Error al enviar:", error);
             setSubmitStatus("error");
+
+            setTimeout(() => setSubmitStatus("idle"), 3000);
         } finally {
             setIsSubmitting(false);
         }

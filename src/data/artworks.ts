@@ -22,7 +22,8 @@ import type { Artwork } from "../types";
 export const artWork: Artwork[] = [
     { 
         id: 1,
-        title: "Alejandra",
+        description: "Un brindis por todas las malas decisiones que nos hicieron sentir vivos.",
+        title: "Alejandra V.V",
         img: Alejandra,
         primaryColor: "#eb1740",
         yearCreation: "2025",
@@ -36,6 +37,7 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 2,
+        description: "Un par de zapatos que no son míos, pero me quedan; lo imperfecto también puede ser destino.",
         title: "Drip Chicken",
         img: DripChicken,
         primaryColor: "#ffdc4d",
@@ -44,7 +46,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 3,
-        title: "Intriging Bunny",
+        description: "La luz tenue acaricia su silueta, pero guarda sus intenciones en secreto.",
+        title: "Bunning",
         img: IntrigingBunny,
         primaryColor: "#f5f5f5",
         yearCreation: "2025",
@@ -52,7 +55,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 4,
-        title: "Load Cat",
+        description: "Habito mayormente en lugares que no existen, y en sueños que aún no despiertan.",
+        title: "Loading cat",
         img: LoadCat,
         primaryColor: "#fa6332",
         yearCreation: "2025",
@@ -60,6 +64,7 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 5,
+        description: "Suspira canciones de amor que nadie escucha, pero el eco se queda en el aire.",
         title: "Lovely Cat",
         img: LovelyCat,
         primaryColor: "#55173d",
@@ -68,6 +73,7 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 6,
+        description: "Una mirada intensa, arrepentida del pasado y sin ojos para el futuro.",
         title: "Sad Cat",
         img: SadCat,
         primaryColor: "#fd8ca0",
@@ -76,7 +82,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 7,
-        title: "Tongue Dog",
+        description: "Mira al mundo, saca la lengua y se ríe de todos, incluso de sí mismo.",
+        title: "Blehhh",
         img: TongueDog,
         primaryColor: "#e19743",
         yearCreation: "2025",
@@ -84,7 +91,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 8,
-        title: "Emma",
+        description: "Silenciosa y etérea, habla con los ojos en un lenguaje que no necesita palabras.",
+        title: "Emma Myers",
         img: Emma,
         primaryColor: "#234975",
         yearCreation: "2025",
@@ -92,7 +100,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 9,
-        title: "Church",
+        description: "Frente a Dios haremos una promesa que hasta el cielo querrá escuchar.",
+        title: "Sunday Promise",
         img: Church,
         primaryColor: "#63a3eb",
         yearCreation: "2025",
@@ -100,7 +109,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 10,
-        title: "Bunny",
+        description: "Respira solo para quedarse sin aliento, como si el aire fuera recuerdo.",
+        title: "Singing Bunny",
         img: Bunny,
         primaryColor: "#332a2f",
         yearCreation: "2024",
@@ -108,6 +118,7 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 11,
+        description: "¿Cuál es la prisa cuando nadie te necesita? La marea sigue su ritmo, y yo el mío.",
         title: "Chill Fish",
         img: ChillFish,
         primaryColor: "#3d7fb1",
@@ -116,7 +127,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 12,
-        title: "Cinnabun",
+        description: "Una vez más el tiempo fue subestimado; el reloj ríe, yo solo suspiro.",
+        title: "Hmmm...",
         img: CinnabunExport,
         primaryColor: "#d7cab3",
         yearCreation: "2024",
@@ -124,7 +136,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 13,
-        title: "Deer",
+        description: "Al menos soy alguien importante en un campo de flores que me escucha rezar.",
+        title: "Wilds",
         img: Deer,
         primaryColor: "#414263",
         yearCreation: "2024",
@@ -132,7 +145,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 14,
-        title: "Dog Ramen",
+        description: "Quizá no era lo que esperaba, pero no podría estar más satisfecho.",
+        title: "Dog Ramen’t",
         img: DogRamen,
         primaryColor: "#6c475c",
         yearCreation: "2024",
@@ -140,7 +154,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 15,
-        title: "Flower Dog",
+        description: "No tiene precio, pero lleva toda la intención del mundo.",
+        title: "Dog Gratitude",
         img: FlowerDog,
         primaryColor: "#fff9e4",
         yearCreation: "2024",
@@ -148,7 +163,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 16,
-        title: "Flowers",
+        description: "Nacimos de la misma tierra, pero florecemos de forma distinta.",
+        title: "Twin Blooms",
         img: Flowers,
         primaryColor: "#3a6e96",
         yearCreation: "2024",
@@ -156,7 +172,8 @@ export const artWork: Artwork[] = [
     },
     { 
         id: 17,
-        title: "Parrot",
+        description: "Debajo del sombrero hay un hombre muy ranchero, y su canto llena el aire.",
+        title: "Hat Parrot",
         img: Parrot,
         primaryColor: "#bfb78f",
         yearCreation: "2024",

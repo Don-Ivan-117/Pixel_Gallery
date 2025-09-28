@@ -3,6 +3,7 @@ import useForm from "../hooks/useForm";
 import HeadingUnderline from "../components/HeadingUnderline";
 import CopyToClip from "../components/CopyToClip";
 import { EmailIcon, UbicationIcon, PhoneIcon } from "../icons/ContactIcons";
+import { iconList } from "../data/icons";
 
 const Contact = () => {
 
@@ -20,13 +21,13 @@ const Contact = () => {
     return (
         <section id="contact" className="py-20 px-6 lg:px-12 relative bg-primary-blue-light">
             <div  className="absolute inset-0 bg-neutral-cream rounded-tl-[3rem] z-0"/>
+            
             <div className="relative max-w-6xl mx-auto z-10">
                 <div className="text-center mb-16">
                     <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-6"> Work Together</h2>
                     <HeadingUnderline/>
                     <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                        Do you want to bring your idea to life? I would love to help you shape your vision and explore how 
-                        we can create something truly extraordinary together.
+                        Want to bring your idea to life? Let’s shape your vision together and create something truly extraordinary.
                     </p>
                 </div>
                 <div className="grid lg:grid-cols-2 gap-12 items-start">
@@ -112,12 +113,12 @@ const Contact = () => {
                                             <div>
                                                 <div className="flex items-center justify-center">
                                                     <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin mr-2" />
-                                                    Enviando...
+                                                    Sending...
                                                 </div>
                                             </div>
                                         ) : (
                                             <div>
-                                                Enviar Consulta
+                                                Send inquiry
                                             </div>
                                         )
                                     }
@@ -126,7 +127,16 @@ const Contact = () => {
                                     submitStatus === "success" && (
                                         <div className="p-4 bg-green-50 border border-green-200 rounded-lg">
                                             <p className="text-green-800 text-sm font-medium">
-                                            ¡Mensaje enviado exitosamente! Te responderé pronto.
+                                                "Your message has been sent successfully. I will respond shortly."
+                                            </p>
+                                        </div>
+                                    )
+                                }
+                                {
+                                    submitStatus === "error" && (
+                                        <div className="p-4 bg-red-50 border border-red-200 rounded-lg">
+                                            <p className="text-red-800 text-sm font-medium">
+                                                "Failed to send the email."
                                             </p>
                                         </div>
                                     )
@@ -181,29 +191,24 @@ const Contact = () => {
                         </div>
                         {/* Services */}
                         <div>
-                            <h4 className="font-semibold text-slate-900 mb-4">Servicios Disponibles</h4>
-                            <div className="grid grid-cols-2 gap-3 text-center mx-auto">
-                                <span className="justify-center py-2 text-gray-700 border border-gray-300 rounded-xl">
-                                Arte Digital
-                                </span>
-                                <span className="justify-center py-2 text-gray-700 border border-gray-300 rounded-xl">
-                                Desarrollo Web
-                                </span>
-                                <span className="justify-center py-2 text-gray-700 border border-gray-300 rounded-xl">
-                                Diseño UI/UX
-                                </span>
-                                <span className="justify-center py-2 text-gray-700 border border-gray-300 rounded-xl">
-                                Consultoría
-                                </span>
+                            <h4 className="font-semibold text-gray-900 mb-4">Follow me</h4>
+                            <div className="flex space-x-4">
+                                {iconList.map(({ id, url, name, component: Icon }) => (
+                                    <a
+                                    key={id}
+                                    aria-label={`Go to ${name}`}
+                                    href={url}
+                                    rel="noopener noreferrer"
+                                    target="_blank"
+                                    className="group relative flex items-center justify-center w-12 h-12 rounded-xl bg-[#f8f0e3]/60 backdrop-blur-md shadow-sm border border-transparent hover:border-primary-blue transition-all duration-300 ease-in-out"
+                                    >
+                                        <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-primary-rose to-primary-blue opacity-0 group-hover:opacity-10 transition-opacity duration-300" />
+                                        <Icon className="relative w-6 h-6 text-gray-600 group-hover:text-primary-blue transition-colors duration-300" />
+                                    </a>
+                                ))}
                             </div>
                         </div>
                         {/* Social Links */}
-                        {/* <div>
-                            <h4 className="font-semibold text-slate-900 mb-4">Follow me</h4>
-                            
-                            <div className="flex space-x-3">
-                            </div>  
-                        </div> */}
                     </div>
                 </div>
             </div>

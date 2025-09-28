@@ -1,5 +1,6 @@
 import type { Artwork, Version } from "../types";
 import { NextIcon, PreviousIcon } from "../icons/ActionIcons";
+import "../styles/globals.css";
 import { Button, Card, CardBody, CardFooter, CardHeader, Modal, ModalBody, ModalContent } from "@heroui/react";
 
 type ArtworkModalProps = {
@@ -40,9 +41,11 @@ const ArtworkModal = ({ isOpen, onClose, selectItem, displayedImg, displayedColo
                                     </button>
                                     <img
                                         alt={selectItem.title}
-                                        className="w-full h-full object-contain rounded-2xl"
+                                        className="w-full h-full object-contain rounded-2xl pointer-events-none"
                                         src={displayedImg}
                                         loading="lazy"
+                                        draggable="false"
+                                        onDragStart={() => false}
                                         style={{backgroundColor: displayedBg}}
                                     />
                                 </div>
@@ -60,14 +63,23 @@ const ArtworkModal = ({ isOpen, onClose, selectItem, displayedImg, displayedColo
                                         </span>
                                     </CardHeader>
                                     <CardBody className="px-6 py-4">
-                                        <h1 className="text-4xl font-serif font-bold text-left text-gray-200">
+                                        <h1 className="font-serif font-bold text-left text-3xl sm:text-4xl text-gray-200">
                                             {selectItem.title}
                                         </h1>
-                                        <p className="text-gray-200 mt-2 text-base leading-relaxed max-w-md">
-                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, sed tempora. Pariatur, tenetur.
-                                        </p>
+                                        <div className="mt-2 max-h-17 overflow-y-auto pr-2 custom-scrollbar md:max-h-none md:overflow-visible md:pr-0 ">
+                                            <blockquote className="poetic-quote">
+                                                <span className="quote-marks text-muted-foreground text-white/50">"</span>
+                                                <span className="text-white/80 italic tracking-tight leading-relaxed text-base sm:text-lg">
+                                                    {selectItem.description} Lorem ipsum dolor sit amet consectetur
+                                                    adipisicing elit. Expedita odio, sapiente saepe voluptate ex molestias
+                                                    recusandae quod! Numquam eos laboriosam quam voluptate sed. Quod reiciendis
+                                                    asperiores nulla maiores facilis reprehenderit?
+                                                </span>
+                                                <span className="quote-marks text-muted-foreground text-white/50">"</span>
+                                            </blockquote>
+                                        </div>
                                         <div className="flex gap-3 mt-6 flex-wrap">
-                                            <button className={`rounded-full border px-4 py-2 text-sm transition-all duration-300 ${!activeVersion ? "bg-gray-200 text-black font-semibold shadow-md": "bg-transparent text-white border-white"}`} onClick={() => setActiveVersion(null)}>
+                                            <button className={`rounded-full border px-4 py-2 text-sm transition-all duration-300 ${!activeVersion && selectItem.alternativePalette ? "bg-gray-200 text-black font-semibold shadow-md": "bg-transparent text-white border-white"}`} onClick={() => setActiveVersion(null)}>
                                                 Original
                                             </button>
                                             {selectItem.alternativePalette?.map((version, index) => (
