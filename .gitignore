@@ -27,4 +27,4 @@ dist-ssr
 .env
 
 #imgs
-src/assets
+src/assets/

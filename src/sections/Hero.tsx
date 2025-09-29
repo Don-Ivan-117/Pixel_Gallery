@@ -17,8 +17,8 @@ const Hero = () => {
                     <p className="text-stone-100 text-base font-sans md:text-2xl max-w-md">
                         Recreating what captivates us reveals hidden beauty. Each piece opens a window, inviting viewers to explore fragments and keep returning.
                     </p>
-                    <button className="mt-8 flex text-white uppercase py-4 text-base font-light px-10 border border-white rounded-md hover:bg-white/20 hover:cursor-pointer">
-                        <svg
+                    <button className="mt-8 flex text-white uppercase py-4 text-base font-light px-10 border border-white rounded-md hover:bg-white/20 hover:cursor-pointer" onClick={() => window.location.hash = '#artwork'}>
+                        {/* <svg
                             xmlns="http://www.w3.org/2000/svg"
                             className="icon icon-tabler icon-tabler-download animate-bounce"
                             width="22"
@@ -34,7 +34,7 @@ const Hero = () => {
                             <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" />
                             <path d="M7 11l5 5l5 -5" />
                             <path d="M12 4l0 12" />
-                        </svg>
+                        </svg> */}
                         &nbsp; Get started
                     </button>
                 </div>
