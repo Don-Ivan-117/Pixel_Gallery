@@ -68,12 +68,9 @@ const ArtworkModal = ({ isOpen, onClose, selectItem, displayedImg, displayedColo
                                         </h1>
                                         <div className="mt-2 max-h-17 overflow-y-auto pr-2 custom-scrollbar md:max-h-none md:overflow-visible md:pr-0 ">
                                             <blockquote className="poetic-quote">
-                                                <span className="quote-marks text-muted-foreground text-white/50">"</span>
-                                                <span className="text-white/80 italic tracking-tight leading-relaxed text-base sm:text-lg">
-                                                    {selectItem.description} Lorem ipsum dolor sit amet consectetur
-                                                    adipisicing elit. Expedita odio, sapiente saepe voluptate ex molestias
-                                                    recusandae quod! Numquam eos laboriosam quam voluptate sed. Quod reiciendis
-                                                    asperiores nulla maiores facilis reprehenderit?
+                                                <span className="quote-marks text-muted-foreground text-white/90">"</span>
+                                                <span className="text-white/60 italic tracking-tight leading-relaxed text-base sm:text-lg">
+                                                    {selectItem.descriptionEn}
                                                 </span>
                                                 <span className="quote-marks text-muted-foreground text-white/50">"</span>
                                             </blockquote>
@@ -84,7 +81,7 @@ const ArtworkModal = ({ isOpen, onClose, selectItem, displayedImg, displayedColo
                                             </button>
                                             {selectItem.alternativePalette?.map((version, index) => (
                                                 <button key={index} className={`rounded-full border px-4 py-2 text-sm transition-all duration-300 ${ activeVersion === version ? "bg-gray-200 text-black font-semibold shadow-md" : "bg-transparent text-white border-white"}`} onClick={() => setActiveVersion(version)}>
-                                                    Versión {index + 1}
+                                                    v.color {index + 1}
                                                 </button>
                                             ))}
                                         </div>

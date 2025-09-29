@@ -64,7 +64,7 @@ const Artwork = () => {
                                     </h3>
                                     <span className="text-sm text-slate-500 font-medium">{artwork.yearCreation}</span>
                                 </div>
-                                <p className="text-slate-600 text-sm">Retrato</p>
+                                <p className="text-slate-600 text-sm">Portrait</p>
                                 <div className="flex space-x-2">
                                     {
                                         artwork.colors.map((color)=>(

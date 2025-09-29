@@ -8,6 +8,7 @@ export type Version = {
 export type Artwork = {
     id: number;
     description: string;
+    descriptionEn: string;
     title: string;
     img: string;
     primaryColor: string;
