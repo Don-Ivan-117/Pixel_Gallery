@@ -1,3 +1,5 @@
+import Church from '../assets/img/church.webp';
+
 const Hero = () => {
     return (
         <section id="hero" className="relative h-screen overflow-hidden bg-primary-blue">
@@ -42,7 +44,7 @@ const Hero = () => {
                     <img
                         alt=""
                         aria-hidden="true"
-                        src="src/assets/img/church.webp"
+                        src={Church}
                         className="max-h-full max-w-full object-contain mt-auto pointer-events-none"
                         draggable="false"
                         onDragStart={() => false}

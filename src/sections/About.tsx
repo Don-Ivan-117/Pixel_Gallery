@@ -1,4 +1,5 @@
 import HeadingUnderline from "../components/HeadingUnderline"
+import Flowers from "../assets/img/flowers.webp";
 
 
 const About = () => {
@@ -31,7 +32,7 @@ const About = () => {
                 draggable="false"
                 onDragStart={() => false}
                 loading="lazy"
-                src="src/assets/img/flowers.webp"
+                src={Flowers}
             />
         </section>
     )
